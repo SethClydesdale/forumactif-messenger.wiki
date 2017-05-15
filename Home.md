@@ -1,1 +1,1 @@
-Welcome to the FASMS wiki! You'll find all sorts of useful information here!
+Welcome to the Forumactif Messenger wiki! You'll find all sorts of useful information here!
