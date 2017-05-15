@@ -4,6 +4,8 @@ Forumactif Messenger allows you to configure it the way you want. There's a hand
 - [chat_page](#chat_page)
 - [main_title](#main_title)
 - [embed](#embed)
+- [refresh](#refresh)
+- [flood_control](#flood_control)
 
 ### chat_page
 The `chat_page` config option determines the initial page that's loaded into FAM. By default this option is an empty string `''` which loads the forums and categories on the main index. You can change this option to load a category, forum, or topic. See the examples below.
@@ -32,3 +34,21 @@ Then set the value of embed like so..
 embed : '#FAM-embed-box'
 ```
 You'll want to change the placement of the script to **in the homepage** if you're using this method.
+
+
+### refresh
+The `refresh` config option determines how often Forumactif Messenger checks for new messages and changes (i.e. edits) to existing messages. By default, FAM checks for new messages every `7500` milliseconds. (7.5 seconds) It can be increased or decreased, however, it cannot be lower than `3000` milliseconds. (3 seconds) This rate-limit is set in place so that Forumotion's servers do not get overwhelmed with hundreds of requests per second.
+
+This is how it would look if we set the refresh rate to 5 seconds : 
+```javascript
+refresh : 5000
+```
+
+### flood_control
+The `flood_control` config option limits the amount of messages you can send every few seconds. By default, you must wait `5000` milliseconds (5 seconds) after sending a message before you can send another. This option is set in place to prevent spam, but also to prevent message loss due to sending too many messages on the forum in a small window of time. If you find this option bothersome you can set it to `0`, however, you may experience loss of messages if you send too many at once.
+
+```javascript
+flood_control : 0
+```
+
+It's recommended that you leave this at 5 or 3 seconds, or set it to what flood control is set to on your forum : **Admin Panel > General > Security > flood control**
