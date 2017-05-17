@@ -7,9 +7,7 @@ Forumactif Messenger can be installed directly on your forum via JavaScript code
     - Set the **Placement** as "In all the pages"
     - Last but not least set the **Content** of the script as [this code](https://raw.githubusercontent.com/SethClydesdale/forumactif-messenger/master/fam.js)
 4. When you're finish, save the script and you can now use and test Forumactif Messenger!
+    - For more information about customizing this application check out the [**config**](https://github.com/SethClydesdale/forumactif-messenger/wiki/Config) page.
+    - Also be sure to [**check for updates**](https://github.com/SethClydesdale/forumactif-messenger/wiki/Updating) from time to time, to make sure that you're using the latest version of Forumactif Messenger!
 
 [![](https://i58.servimg.com/u/f58/18/21/60/73/gw45fc10.gif)](https://i58.servimg.com/u/f58/18/21/60/73/gw45fc10.gif)
-
-For more information about customizing this application check out the [**config**](https://github.com/SethClydesdale/forumactif-messenger/wiki/Config) page.
-
-Also be sure to [**check for updates**](https://github.com/SethClydesdale/forumactif-messenger/wiki/Updating) from time to time, to make sure that you're using the latest version of Forumactif Messenger!
