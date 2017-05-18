@@ -46,7 +46,7 @@ refresh : 5000
 ```
 
 
-# timeout
+### timeout
 The `timeout` config option specifies how long Forumactif Messenger will remain active in chats while the user is inactive (not typing, using mouse, etc..). By default, after 10 minutes (`10*60*1000` milliseconds) of inactivity Forumactif Messenger will stop checking for new messages until the user has become active again.
 
 [![](https://i58.servimg.com/u/f58/18/21/41/30/captur42.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur42.png)
