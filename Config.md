@@ -5,6 +5,7 @@ Forumactif Messenger allows you to configure it the way you want. There's a hand
 - [main_title](#main_title)
 - [embed](#embed)
 - [refresh](#refresh)
+- [timeout](#timeout)
 - [flood_control](#flood_control)
 
 ### chat_page
@@ -43,6 +44,21 @@ This is how it would look if we set the refresh rate to 5 seconds :
 ```javascript
 refresh : 5000
 ```
+
+
+# timeout
+The `timeout` config option specifies how long Forumactif Messenger will remain active in chats while the user is inactive (not typing, using mouse, etc..). By default, after 10 minutes (`10*60*1000` milliseconds) of inactivity Forumactif Messenger will stop checking for new messages until the user has become active again.
+
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur42.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur42.png)
+
+You can increase or decrease the timeout limit, however, it can go no higher than 15 minutes (`15*60*1000`). This is how the maximum timeout limit will look : 
+
+```javascript
+timeout : 15*60*1000
+```
+
+This option is meant to help reduce the amount of requests sent to the server.
+
 
 ### flood_control
 The `flood_control` config option limits the amount of messages you can send every few seconds. By default, you must wait `5000` milliseconds (5 seconds) after sending a message before you can send another. This option is set in place to prevent spam, but also to prevent message loss due to sending too many messages on the forum in a small window of time. If you find this option bothersome you can set it to `0`, however, you may experience loss of messages if you send too many at once.
