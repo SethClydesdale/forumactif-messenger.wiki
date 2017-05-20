@@ -50,7 +50,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Misc
-- [ ] add tooltips to various icons so people know what they do.
+- [x] add tooltips to various icons so people know what they do.
 - [ ] add new styles for quotes, codeboxes, etc.. in messages (collapsing these elements by default is preferred)
 - [x] add theme color to FAM toolbar on Forumactif Edge
 - [x] add icons to topics and forums so it's easier to differentiate the two
