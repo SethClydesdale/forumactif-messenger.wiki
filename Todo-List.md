@@ -32,7 +32,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
     - [ ] add "attach an image"
       - [ ] integrate servimg into this option for uploading
     - [ ] add "attach a gif" (we can utilize the Giphy API)
-    - [ ] add "attach a video" (I was thinking youtube, but do they have a search API?)
+    - [ ] add "attach a video" (we'll have to research the Youtube API)
   - [x] add height limit to images in messages
     - [ ] we still want people to be able to view the full size, so we need to create a viewer that shows the full image on click.
 - [x] add new topic button
