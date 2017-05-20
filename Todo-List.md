@@ -13,7 +13,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
     - [ ] add chat bubble color preference
   - [x] an About button for viewing info about FAM + Checking for updates on Github
 - [x] add tab functionality, so the user can have multiple instances of FAM open.
-  - [ ] utilize localStorage to remember the user's opened tabs
+  - [x] utilize localStorage to remember the user's opened tabs
+  - [ ] add drag and drop functionality for tabs
 - [ ] add page numbers to forums to load older / newer pages
 
 
@@ -37,6 +38,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [x] add new topic button
   - [x] setup new topic form and sending functionality
   - [x] load the created topic once it's submitted
+- [ ] add mark all messages read button
 - [ ] add button in chats to view older posts
 - [ ] temporarily store the last sent message so it can be resent in the event an error occurs.
 
@@ -56,7 +58,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 ## Fix / Change
-- [ ] Change how drop downs disappear. Instead of on mouseleave, let's use onclick of another element.
+- [x] fix ad forums showing. Our main focus is forums, so these two "forum" types should be hidden.
+- [x] Change how drop downs disappear. Instead of on mouseleave, let's use onclick of another element.
 - [ ] fix emoticon drop down scroll bar disappearing
 - [x] fix actions bar visible when not in a topic
 - [x] fix message listener still active while viewing about page
