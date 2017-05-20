@@ -4,9 +4,13 @@ Forumactif Messenger allows you to configure it the way you want. There's a hand
 - [chat_page](#chat_page)
 - [main_title](#main_title)
 - [embed](#embed)
+- [tabs](#tabs)
 - [refresh](#refresh)
 - [timeout](#timeout)
 - [flood_control](#flood_control)
+- [no_avatar](#no_avatar)
+- [no_name](#no_name)
+- [lang](#lang)
 
 ### chat_page
 The `chat_page` config option determines the initial page that's loaded into FAM. By default this option is an empty string `''` which loads the forums and categories on the main index. You can change this option to load a category, forum, or topic. See the examples below.
@@ -36,6 +40,15 @@ embed : '#FAM-embed-box'
 ```
 You'll want to change the placement of the script to **in the homepage** if you're using this method.
 
+
+### tabs 
+The `tabs` config option allows you to enable and disable the tabs in Forumactif Messenger. Set this option to `false` if you don't want or don't need to use the tabs.
+
+```javascript
+tabs : false
+```
+
+The tabs are mainly for if you have multiple chat topics and forums, and want to keep them open in different tabs so you can quickly jump to them. If you're only using one chat topic as the `chat_page` then this option is best set to `false`.
 
 ### refresh
 The `refresh` config option determines how often Forumactif Messenger checks for new messages and changes (i.e. edits) to existing messages. By default, FAM checks for new messages every `7500` milliseconds. (7.5 seconds) It can be increased or decreased, however, it cannot be lower than `3000` milliseconds. (3 seconds) This rate-limit is set in place so that Forumotion's servers do not get overwhelmed with hundreds of requests per second.
@@ -68,3 +81,23 @@ flood_control : 0
 ```
 
 It's recommended that you leave this at 5 or 3 seconds, or set it to what flood control is set to on your forum : **Admin Panel > General > Security > flood control**
+
+
+### no_avatar
+The `no_avatar` config option let's you change the default avatar for member's who do not have one, or in rare cases where the avatar cannot be retrieved. Feel free to change this image to whatever you like by replacing https://illiweb.com/fa/invision/pp-blank-thumb.png with a different image link.
+
+```javascript
+no_avatar : 'https://illiweb.com/fa/invision/pp-blank-thumb.png'
+```
+
+
+### no_name
+The `no_name` config options let's you change the default name for guests and rare cases where the username cannot be retrieved. The default value is `'Anon'`, feel free to change this to whatever you like.
+
+```javascript
+no_name : 'Anon'
+```
+
+
+### lang
+The `lang` config option is an object that contains various texts that display in Forumactif Messenger. This object allows you to change and translate the textual content of Forumactif Messenger to fit what you want, so feel free to edit any of the texts.
