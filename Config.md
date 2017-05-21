@@ -13,7 +13,7 @@ Forumactif Messenger allows you to configure it the way you want. There's a hand
 - [lang](#lang)
 
 ### chat_page
-The `chat_page` config option determines the initial page that's loaded into FAM. By default this option is an empty string `''` which loads the forums and categories on the main index. You can change this option to load a category, forum, or topic. See the examples below.
+The `chat_page` config option determines the initial page that's loaded into Forumactif Messenger. By default this option is an empty string `''` which loads the forums and categories on the main index. You can change this option to load a category, forum, or topic. See the examples below.
 
 **category :** `chat_page : '/c1-my-first-category'`
 
@@ -21,7 +21,13 @@ The `chat_page` config option determines the initial page that's loaded into FAM
 
 **topic :** `chat_page : '/t1-my-first-topic'`
 
-Generally speaking, all you need to do is copy the URL of that page you want to load and paste it here. Note that the URL must link to either a category, forum, or topic. Anything else may cause an error.
+Generally speaking, all you need to do is copy the URL of the page you want to load and paste it as the value for this option. For example, say I want to load the topics of http://fmdesign.forumotion.com/f1-general-discussion into Forumactif Messenger. I'll place this link as it's value and voilà, the topics are loaded in !
+
+```javascript
+chat_page : 'http://fmdesign.forumotion.com/f1-general-discussion'
+```
+
+**Note :** The URL must link to either a category, forum, or topic. Anything else may cause an error.
 
 
 ### main_title
