@@ -29,13 +29,17 @@ chat_page : 'http://fmdesign.forumotion.com/f1-general-discussion'
 
 **Note :** The URL must link to either a category, forum, or topic. Anything else may cause an error.
 
+---
 
 ### main_title
 The `main_title` config option changes the initial title of FAM. By default it's set as "Select a Group" and changes when you navigate to a forum or topic. If there's nowhere to navigate this title remains the same. Change the main_title to "My awesome chatbox" to get a feel for how it works.
 
+[![](https://i58.servimg.com/u/f58/18/21/41/30/mainti10.png)](https://i58.servimg.com/u/f58/18/21/41/30/mainti10.png)
+
+---
 
 ### embed
-`embed` is a slightly advanced option that allows you to embed FAM into a container on your forum. It takes any type of CSS selector, so paste the CSS selector of the element that you want FAM to be inside.. `body` or `#page-body` for example. If you want to embed the chat on your homepage, place the following HTML in the homepage message.
+`embed` is a slightly advanced option that allows you to embed FAM into a container on your forum. It takes any type of CSS selector, so paste the CSS selector of the element that you want FAM to be inside.. `body` or `#page-body` for example. If you want to embed the chat on your homepage, place the following HTML in the homepage message. (**Admin Panel > Display > Generalities > Homepage Message**)
 ```html
 <div id="FAM-embed-box"></div>
 ```
@@ -46,6 +50,11 @@ embed : '#FAM-embed-box'
 ```
 You'll want to change the placement of the script to **in the homepage** if you're using this method.
 
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur45.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur45.png)
+
+You can of course place the HTML tag given in this example anywhere you want ; it's not limited to the homepage message.
+
+---
 
 ### tabs 
 The `tabs` config option allows you to enable and disable the tabs in Forumactif Messenger. Set this option to `false` if you don't want or don't need to use the tabs.
@@ -54,7 +63,11 @@ The `tabs` config option allows you to enable and disable the tabs in Forumactif
 tabs : false
 ```
 
+[![](https://i58.servimg.com/u/f58/18/21/41/30/tabs10.png)](https://i58.servimg.com/u/f58/18/21/41/30/tabs10.png)
+
 The tabs are mainly for if you have multiple chat topics and forums, and want to keep them open in different tabs so you can quickly jump to them. If you're only using one chat topic as the `chat_page` then this option is best set to `false`.
+
+---
 
 ### refresh
 The `refresh` config option determines how often Forumactif Messenger checks for new messages and changes (i.e. edits) to existing messages. By default, FAM checks for new messages every `7500` milliseconds. (7.5 seconds) It can be increased or decreased, however, it cannot be lower than `3000` milliseconds. (3 seconds) This rate-limit is set in place so that Forumotion's servers do not get overwhelmed with hundreds of requests per second.
@@ -64,6 +77,7 @@ This is how it would look if we set the refresh rate to 5 seconds :
 refresh : 5000
 ```
 
+---
 
 ### timeout
 The `timeout` config option specifies how long Forumactif Messenger will remain active in chats while the user is inactive (not typing, using mouse, etc..). By default, after 10 minutes (`10*60*1000` milliseconds) of inactivity Forumactif Messenger will stop checking for new messages until the user has become active again.
@@ -78,6 +92,7 @@ timeout : 15*60*1000
 
 This option is meant to help reduce the amount of requests sent to the server.
 
+---
 
 ### flood_control
 The `flood_control` config option limits the amount of messages you can send every few seconds. By default, you must wait `5000` milliseconds (5 seconds) after sending a message before you can send another. This option is set in place to prevent spam, but also to prevent message loss due to sending too many messages on the forum in a small window of time. If you find this option bothersome you can set it to `0`, however, you may experience loss of messages if you send too many at once.
@@ -88,6 +103,7 @@ flood_control : 0
 
 It's recommended that you leave this at 5 or 3 seconds, or set it to what flood control is set to on your forum : **Admin Panel > General > Security > flood control**
 
+---
 
 ### no_avatar
 The `no_avatar` config option let's you change the default avatar for member's who do not have one, or in rare cases where the avatar cannot be retrieved. Feel free to change this image to whatever you like by replacing https://illiweb.com/fa/invision/pp-blank-thumb.png with a different image link.
@@ -96,6 +112,7 @@ The `no_avatar` config option let's you change the default avatar for member's w
 no_avatar : 'https://illiweb.com/fa/invision/pp-blank-thumb.png'
 ```
 
+---
 
 ### no_name
 The `no_name` config options let's you change the default name for guests and rare cases where the username cannot be retrieved. The default value is `'Anon'`, feel free to change this to whatever you like.
@@ -104,6 +121,7 @@ The `no_name` config options let's you change the default name for guests and ra
 no_name : 'Anon'
 ```
 
+---
 
 ### lang
 The `lang` config option is an object that contains various texts that display in Forumactif Messenger. This object allows you to change and translate the textual content of Forumactif Messenger to fit what you want, so feel free to edit any of the texts.
