@@ -60,7 +60,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 ## Fix / Change
 - [x] fix ad forums showing. Our main focus is forums, so these two "forum" types should be hidden.
 - [x] Change how drop downs disappear. Instead of on mouseleave, let's use onclick of another element.
-- [ ] fix emoticon drop down scroll bar disappearing
+- [ ] fix emoticon drop down scroll bar disappearing (appears to only occur in Opera)
+- [x] fix FAM not initializing when a null selector is passed to the embed config option.
 - [x] fix actions bar visible when not in a topic
 - [x] fix message listener still active while viewing about page
 - [ ] fix guests being able to post when there's no reply button
