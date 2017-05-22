@@ -29,10 +29,12 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [ ] add indicator for flood control timeout
   - [x] work on emoticons popup
   - [ ] work on attachment popup for images and videos
-    - [ ] add "attach an image"
-      - [ ] integrate servimg into this option for uploading
+    - [ ] add number on attachment button to indicate the number of attached items
+    - [x] add "attach an image"
+      - [x] integrate servimg into this option for uploading
     - [ ] add "attach a gif" (we can utilize the Giphy API)
     - [ ] add "attach a video" (we'll have to research the Youtube API)
+    - [ ] add attachment manager so the user can remove attachments
   - [x] add height limit to images in messages
     - [ ] we still want people to be able to view the full size, so we need to create a viewer that shows the full image on click.
 - [x] add new topic button
