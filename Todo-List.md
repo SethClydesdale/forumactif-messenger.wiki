@@ -19,6 +19,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Messaging
+- [ ] make clicking a username in the topics add a mention handle to the textarea. (@"username")
 - [x] add message submission in topics
   - [ ] add message editing
   - [ ] add message deletion
@@ -29,10 +30,10 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [ ] add indicator for flood control timeout
   - [x] work on emoticons popup
   - [ ] work on attachment popup for images and videos
-    - [ ] add number on attachment button to indicate the number of attached items
+    - [x] add number on attachment button to indicate the number of attached items
     - [x] add "attach an image"
       - [x] integrate servimg into this option for uploading
-    - [ ] add "attach a gif" (we can utilize the Giphy API)
+    - [x] add "attach a gif" (we can utilize the Giphy API)
     - [ ] add "attach a video" (we'll have to research the Youtube API)
     - [ ] add attachment manager so the user can remove attachments
   - [x] add height limit to images in messages
@@ -73,6 +74,10 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [x] fix similar topics and other non-message elements displaying as anon message
 - [x] fix button and input styles on modernbb
 - [ ] clean up timestamps to remove unnecessary data, or just make them look nicer.
+- [ ] fix bug when posting the below value over AJAX
+```
+[table class="FAM-attachment"][tr][td][img]http://media3.giphy.com/media/UotLuplZSzKRa/giphy.gif[/img][/td][/tr][tr][td][img]http://media2.giphy.com/media/W8krmZSDxPIfm/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/an161HTrtRIGs/giphy.gif[/img][/td][/tr][tr][td][img]http://media4.giphy.com/media/GxN4ics7OlvsA/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/wRcVVdX7wzUbK/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/5r5J4JD9miis/giphy.gif[/img][/td][/tr][tr][td][img]https://media0.giphy.com/media/aEXP6scfSSwQo/giphy.gif[/img][/td][/tr][tr][td][img]http://media3.giphy.com/media/OmK8lulOMQ9XO/giphy.gif[/img][/td][/tr][tr][td][img]http://media4.giphy.com/media/ExMGjbktr4phe/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/W3QKEujo8vztC/giphy.gif[/img][/td][/tr][/table]
+```
 
 
 ## Ideas for later development stages
