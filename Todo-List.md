@@ -14,12 +14,13 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [x] an About button for viewing info about FAM + Checking for updates on Github
 - [x] add tab functionality, so the user can have multiple instances of FAM open.
   - [x] utilize localStorage to remember the user's opened tabs
+  - [x] add a config option for opening multiple tabs on startup
   - [ ] add drag and drop functionality for tabs
 - [ ] add page numbers to forums to load older / newer pages
 
 
 #### Messaging
-- [ ] make clicking a username in the topics add a mention handle to the textarea. (@"username")
+- [x] make clicking a username in the topics add a mention handle to the textarea. (@"username")
 - [x] add message submission in topics
   - [ ] add message editing
   - [ ] add message deletion
@@ -29,13 +30,13 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [ ] add notification when new messages are posted
   - [ ] add indicator for flood control timeout
   - [x] work on emoticons popup
-  - [ ] work on attachment popup for images and videos
+  - [x] work on attachment popup for images and videos
     - [x] add number on attachment button to indicate the number of attached items
     - [x] add "attach an image"
       - [x] integrate servimg into this option for uploading
     - [x] add "attach a gif" (we can utilize the Giphy API)
-    - [ ] add "attach a video" (we'll have to research the Youtube API)
-    - [ ] add attachment manager so the user can remove attachments
+    - [x] add "attach a video"
+    - [x] add attachment manager so the user can remove attachments
   - [x] add height limit to images in messages
     - [ ] we still want people to be able to view the full size, so we need to create a viewer that shows the full image on click.
 - [x] add new topic button
