@@ -7,12 +7,12 @@ To update Forumactif Messenger click the menu button ("•••"), and click Ab
 
 This will take you to the **about** page, which tells you what version of FAM you're running and the current release on Github. If an update is available a yellow exclamation icon will show and an **update** button will be available. Click this button to get the latest release from Github.
 
-[![](https://i58.servimg.com/u/f58/18/21/41/30/captur39.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur39.png)
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur49.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur49.png)
 
 After a few seconds, the updated code will be available in the textarea. Copy this code and go to **Admin Panel > Modules > JavaScript Codes Management** and update your Forumactif Messenger script with it. Your configuration settings will be maintained, so don't worry about replacing your existing script.
 
-[![](https://i58.servimg.com/u/f58/18/21/41/30/captur41.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur41.png)
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur50.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur50.png)
 
 Once you've saved the updated script, go to **about** again to confirm that you're running the latest version of Forumactif Messenger. If you are, a blue check mark will display and the update button will display as **sync** instead. Clicking the sync button will get the latest release from Github again. It's mainly used in cases where you've made internal modifications and want to revert to the default code.
 
-[![](https://i58.servimg.com/u/f58/18/21/41/30/captur40.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur40.png)
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur48.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur48.png)
