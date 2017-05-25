@@ -27,6 +27,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [ ] add ability to moderate messages (check permissions by query selecting the topic modtools)
   - [x] add auto-refresh for new messages
     - [x] add timeout for auto-refresh after period of inactivity
+      - [ ] instantly check for new messages after the user removes the inactivity overlay
   - [ ] add notification when new messages are posted
   - [ ] add indicator for flood control timeout
   - [x] work on emoticons popup
@@ -63,6 +64,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 ## Fix / Change
+- [ ] fix tabs still loading when quickly switching to another. We need to abort the previous request.
 - [x] fix ad forums showing. Our main focus is forums, so these two "forum" types should be hidden.
 - [x] Change how drop downs disappear. Instead of on mouseleave, let's use onclick of another element.
 - [ ] fix emoticon drop down scroll bar disappearing (appears to only occur in Opera)
