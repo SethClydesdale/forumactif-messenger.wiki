@@ -36,6 +36,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
       - [x] integrate servimg into this option for uploading
     - [x] add "attach a gif" (we can utilize the Giphy API)
     - [x] add "attach a video"
+      - [ ] We should consider upgrading the video search to use the [youtube search API](https://developers.google.com/youtube/v3/docs/search/list) later on
     - [x] add attachment manager so the user can remove attachments
   - [x] add height limit to images in messages
     - [ ] we still want people to be able to view the full size, so we need to create a viewer that shows the full image on click.
