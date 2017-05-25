@@ -88,7 +88,7 @@ initial_tabs : [
   {
     url : 'http://fmdesign.forumotion.com/f1-general-discussion',
     title : 'General Discussion'
-  },
+  }
 ],
 ```
 After you have done this, save the script and clear your browser cache to see if your new tab is available on start up. Clearing your browser cache is required, because you need to delete your saved tab history to see the start up (or "initial") tabs.
@@ -109,7 +109,7 @@ initial_tabs : [
   {
     url : 'http://fmdesign.forumotion.com/f5-introductions-and-farewells',
     title : 'Introductions'
-  },
+  }
 ],
 ```
 
@@ -155,7 +155,7 @@ It's recommended that you leave this at 5 or 3 seconds, or set it to what flood 
 The `max_attachments` config option allows you to set a limit for message attachments. By default you can only include `10` attachments in your messages. If you want to decrease or increase this limit, simply modify the number. For example, say you want to only allow `1` attachment per message :
 
 ```javascript
-max_attachments : 1,
+max_attachments : 1
 ```
 
 Whenever the user tries to add more than `1` attachment they will be met with an error message.
