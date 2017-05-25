@@ -5,9 +5,11 @@ Forumactif Messenger allows you to configure it the way you want. There's a hand
 - [main_title](#main_title)
 - [embed](#embed)
 - [tabs](#tabs)
+- [initial_tabs](#initial_tabs)
 - [refresh](#refresh)
 - [timeout](#timeout)
 - [flood_control](#flood_control)
+- [max_attachments](#max_attachments)
 - [no_avatar](#no_avatar)
 - [no_name](#no_name)
 - [lang](#lang)
@@ -69,6 +71,50 @@ The tabs are mainly for if you have multiple chat topics and forums, and want to
 
 ---
 
+### initial_tabs
+The `initial_tabs` config option allows you to load additional tabs on start up. So instead of only starting with 1 tab, you can start with 3, 4, or even 5. This option is a tad advance as it requires you to create tabs using the FAM history object syntax, but here's an example snippet to make it easy.
+
+```javascript
+{
+  url : '',
+  title : ''
+},
+```
+Make sure to fill in `url` with the URL of the category, forum, or topic you want to load, and fill in `title` with the title you want to give this tab.
+
+Once you have filled in these two fields, paste your tab code inside `initial_tabs` so it looks like the example below.
+```javascript
+initial_tabs : [
+  {
+    url : 'http://fmdesign.forumotion.com/f1-general-discussion',
+    title : 'General Discussion'
+  },
+],
+```
+After you have done this, save the script and clear your browser cache to see if your new tab is available on start up. Clearing your browser cache is required, because you need to delete your saved tab history to see the start up (or "initial") tabs.
+
+Repeat the steps above to include multiple start up tabs. Just make sure to paste you tabs after each other like in the example below.
+```javascript
+initial_tabs : [
+  {
+    url : 'http://fmdesign.forumotion.com/f1-general-discussion',
+    title : 'General Discussion'
+  },
+
+  {
+    url : 'http://fmdesign.forumotion.com/f6-forum-games',
+    title : 'Games'
+  },
+
+  {
+    url : 'http://fmdesign.forumotion.com/f5-introductions-and-farewells',
+    title : 'Introductions'
+  },
+],
+```
+
+---
+
 ### refresh
 The `refresh` config option determines how often Forumactif Messenger checks for new messages and changes (i.e. edits) to existing messages. By default, FAM checks for new messages every `7500` milliseconds. (7.5 seconds) It can be increased or decreased, however, it cannot be lower than `3000` milliseconds. (3 seconds) This rate-limit is set in place so that Forumotion's servers do not get overwhelmed with hundreds of requests per second.
 
@@ -102,6 +148,19 @@ flood_control : 0
 ```
 
 It's recommended that you leave this at 5 or 3 seconds, or set it to what flood control is set to on your forum : **Admin Panel > General > Security > flood control**
+
+---
+
+### max_attachments
+The `max_attachments` config option allows you to set a limit for message attachments. By default you can only include `10` attachments in your messages. If you want to decrease or increase this limit, simply modify the number. For example, say you want to only allow `1` attachment per message :
+
+```javascript
+max_attachments : 1,
+```
+
+Whenever the user tries to add more than `1` attachment they will be met with an error message.
+
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur47.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur47.png)
 
 ---
 
