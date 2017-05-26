@@ -1,7 +1,7 @@
-Forumactif Messenger isn't perfect, so sometimes you may run into a bug or something unexpected. If this ever happens it's recommended that you report the issue so that it can be investigated and fixed. There are a few ways to report a bug, choose your preferred method below.
+Forumactif Messenger isn't perfect, so sometimes you may run into a bug or something unexpected. If this ever happens it's recommended that you report the issue so that it can be investigated and fixed.
 
 ## Where to report your bug
-You can report your bug on...
+There are a few ways to report a bug, choose your preferred method below. You can report your bug on...
 - Github by opening a [new issue](https://github.com/SethClydesdale/forumactif-messenger/issues). If you don't have a Github account [you can create one](https://github.com/join). (It's free!)
 - The [English Support Forum](http://help.forumotion.com/t152951-forumactif-messenger-instant-message-application-for-forumotion#1047237) for Forumotion. You will have to [register an account](http://help.forumotion.com/register) on the forum. If you cannot view the linked topic, send your bug report via PM to [Ange Tuteur](http://help.forumotion.com/privmsg?mode=post&u=88576).
 
