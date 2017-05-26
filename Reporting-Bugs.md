@@ -13,7 +13,7 @@ If possible, please include the following information in your bug report.
 
 Sometimes sending a specific message causes an error, preventing the message from being sent. If this occurs for you, even after resending multiple times, please provide the ENTIRE text for the message so that it can be reviewed to figure out what caused the error. Your message will be available in textarea : 
 
-![](https://i58.servimg.com/u/f58/18/21/41/30/captur52.png)
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur52.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur52.png)
 
 ## Questions
 If you have any questions about Forumactif Messenger or reporting bugs, please use the links provided [here](#where-to-report-your-bug).
