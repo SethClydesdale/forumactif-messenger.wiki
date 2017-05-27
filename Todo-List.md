@@ -74,17 +74,20 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [x] fix button and input styles on modernbb
 - [x] fix Forumactif Messenger not checking for new messages after removing inactivity overlay.
 - [x] clean up timestamps to remove unnecessary data, or just make them look nicer.
-- [ ] fix emoticon drop down scroll bar disappearing (appears to only occur in Opera)
+- [x] fix emoticon drop down scroll bar disappearing (appears to only occur in Opera)
 - [ ] fix guests being able to post when there's no reply button
   - [ ] also fix the message sending for guests so guests can leave messages ; it'll require extra data during submission.
 - [ ] fix scrolling to the last message when images aren't loaded
-- [ ] fix message submission on Firefox. After sending or receiving a message you will be unable to send anymore messages.
-- [ ] fix bug when posting the below value over AJAX
+- [x] fix message submission ~~on Firefox.~~ After sending or receiving a message you will be unable to send anymore messages.
+  - The problem wasn't related to Firefox, it was caused by a profile pref. : "Display a notification when new replies are written."
+- [x] fix bug when posting the below value over AJAX
 ```
 [table class="FAM-attachment"][tr][td][img]http://media3.giphy.com/media/UotLuplZSzKRa/giphy.gif[/img][/td][/tr][tr][td][img]http://media2.giphy.com/media/W8krmZSDxPIfm/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/an161HTrtRIGs/giphy.gif[/img][/td][/tr][tr][td][img]http://media4.giphy.com/media/GxN4ics7OlvsA/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/wRcVVdX7wzUbK/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/5r5J4JD9miis/giphy.gif[/img][/td][/tr][tr][td][img]https://media0.giphy.com/media/aEXP6scfSSwQo/giphy.gif[/img][/td][/tr][tr][td][img]http://media3.giphy.com/media/OmK8lulOMQ9XO/giphy.gif[/img][/td][/tr][tr][td][img]http://media4.giphy.com/media/ExMGjbktr4phe/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/W3QKEujo8vztC/giphy.gif[/img][/td][/tr][/table]
 ```
 
 
 ## Ideas for later development stages
+- [ ] create a github page for configuring Forumactif Messenger.
+  - [ ] include a translation option in this page that loads a user-generated lang object from the Github repo.
 - [ ] add pm support
 - [ ] turn into app w/[electron](https://electron.atom.io/)
