@@ -27,7 +27,6 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [ ] add ability to moderate messages (check permissions by query selecting the topic modtools)
   - [x] add auto-refresh for new messages
     - [x] add timeout for auto-refresh after period of inactivity
-      - [ ] instantly check for new messages after the user removes the inactivity overlay
   - [ ] add notification when new messages are posted
   - [ ] add indicator for flood control timeout
   - [x] work on emoticons popup
@@ -46,7 +45,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [x] load the created topic once it's submitted
 - [ ] add mark all messages read button
 - [ ] add button in chats to view older posts
-- [ ] temporarily store the last sent message so it can be resent in the event an error occurs.
+- [x] temporarily store the last sent message so it can be resent in the event an error occurs.
 
 
 #### Customization
@@ -64,20 +63,22 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 ## Fix / Change
-- [ ] fix tabs still loading when quickly switching to another. We need to abort the previous request.
+- [x] fix tabs still loading when quickly switching to another. We need to abort the previous request.
 - [x] fix ad forums showing. Our main focus is forums, so these two "forum" types should be hidden.
 - [x] Change how drop downs disappear. Instead of on mouseleave, let's use onclick of another element.
-- [ ] fix emoticon drop down scroll bar disappearing (appears to only occur in Opera)
 - [x] fix FAM not initializing when a null selector is passed to the embed config option.
 - [x] fix actions bar visible when not in a topic
 - [x] fix message listener still active while viewing about page
-- [ ] fix guests being able to post when there's no reply button
-  - [ ] also fix the message sending for guests so guests can leave messages ; it'll require extra data during submission.
-- [ ] fix scrolling to the last message when images aren't loaded
 - [x] fix avatars and usernames so they link to the user profile
 - [x] fix similar topics and other non-message elements displaying as anon message
 - [x] fix button and input styles on modernbb
-- [ ] clean up timestamps to remove unnecessary data, or just make them look nicer.
+- [x] fix Forumactif Messenger not checking for new messages after removing inactivity overlay.
+- [x] clean up timestamps to remove unnecessary data, or just make them look nicer.
+- [ ] fix emoticon drop down scroll bar disappearing (appears to only occur in Opera)
+- [ ] fix guests being able to post when there's no reply button
+  - [ ] also fix the message sending for guests so guests can leave messages ; it'll require extra data during submission.
+- [ ] fix scrolling to the last message when images aren't loaded
+- [ ] fix message submission on Firefox. After sending or receiving a message you will be unable to send anymore messages.
 - [ ] fix bug when posting the below value over AJAX
 ```
 [table class="FAM-attachment"][tr][td][img]http://media3.giphy.com/media/UotLuplZSzKRa/giphy.gif[/img][/td][/tr][tr][td][img]http://media2.giphy.com/media/W8krmZSDxPIfm/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/an161HTrtRIGs/giphy.gif[/img][/td][/tr][tr][td][img]http://media4.giphy.com/media/GxN4ics7OlvsA/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/wRcVVdX7wzUbK/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/5r5J4JD9miis/giphy.gif[/img][/td][/tr][tr][td][img]https://media0.giphy.com/media/aEXP6scfSSwQo/giphy.gif[/img][/td][/tr][tr][td][img]http://media3.giphy.com/media/OmK8lulOMQ9XO/giphy.gif[/img][/td][/tr][tr][td][img]http://media4.giphy.com/media/ExMGjbktr4phe/giphy.gif[/img][/td][/tr][tr][td][img]http://media1.giphy.com/media/W3QKEujo8vztC/giphy.gif[/img][/td][/tr][/table]
