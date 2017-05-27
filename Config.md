@@ -184,3 +184,5 @@ no_name : 'Anon'
 
 ### lang
 The `lang` config option is an object that contains various texts that display in Forumactif Messenger. This object allows you to change and translate the textual content of Forumactif Messenger to fit what you want, so feel free to edit any of the texts.
+
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur53.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur53.png)
