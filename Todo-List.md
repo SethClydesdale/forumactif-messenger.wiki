@@ -39,7 +39,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
       - [ ] We should consider upgrading the video search to use the [youtube search API](https://developers.google.com/youtube/v3/docs/search/list) later on
     - [x] add attachment manager so the user can remove attachments
   - [x] add height limit to images in messages
-    - [ ] we still want people to be able to view the full size, so we need to create a viewer that shows the full image on click.
+    - [x] we still want people to be able to view the full size, so we need to create a viewer that shows the full image on click.
 - [x] add new topic button
   - [x] setup new topic form and sending functionality
   - [x] load the created topic once it's submitted
@@ -75,9 +75,10 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [x] fix Forumactif Messenger not checking for new messages after removing inactivity overlay.
 - [x] clean up timestamps to remove unnecessary data, or just make them look nicer.
 - [x] fix emoticon drop down scroll bar disappearing (appears to only occur in Opera)
-- [ ] fix guests being able to post when there's no reply button
-  - [ ] also fix the message sending for guests so guests can leave messages ; it'll require extra data during submission.
+- [x] fix guests being able to post when there's no reply button
+  - [x] also fix the message sending for guests so guests can leave messages ; it'll require extra data during submission.
 - [ ] fix scrolling to the last message when images aren't loaded
+- [x] fix servimg popup being blocked on some forums.
 - [x] fix message submission ~~on Firefox.~~ After sending or receiving a message you will be unable to send anymore messages.
   - The problem wasn't related to Firefox, it was caused by a profile pref. : "Display a notification when new replies are written."
 - [x] fix bug when posting the below value over AJAX
