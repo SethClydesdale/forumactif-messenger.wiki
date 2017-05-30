@@ -113,6 +113,27 @@ initial_tabs : [
 ],
 ```
 
+#### Custom Tab Content
+Aside from loading pages you can also create custom tab content using [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML). The syntax for creating a custom HTML tab looks like this.
+```javascript
+{
+  html : '',
+  title : 'Custom HTML Tab'
+},
+```
+
+It's useful in instances where you want to create a tab that has unique content. For example, say you wanted to import the default Forumotion chatbox into Forumactif Messenger via a tab. We can use a custom html tab to do just that!
+```javascript
+{
+  html : '<iframe id="FAM-chatbox" src="/chatbox/index.forum"></iframe><style type="text/css">#FAM-content{position:relative}#FAM-chatbox{position:absolute;top:0;left:0;width:100%;height:100%;border:none}</style>',
+  title : 'Chatbox'
+}
+```
+
+Once applied to the initial_tabs array, our custom HTML tab will be available.
+
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur55.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur55.png)
+
 ---
 
 ### refresh
