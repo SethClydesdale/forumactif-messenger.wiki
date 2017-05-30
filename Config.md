@@ -127,7 +127,7 @@ It's useful in instances where you want to create a tab that has unique content.
 {
   html : '<iframe id="FAM-chatbox" src="/chatbox/index.forum"></iframe><style type="text/css">#FAM-content{position:relative}#FAM-chatbox{position:absolute;top:0;left:0;width:100%;height:100%;border:none}</style>',
   title : 'Chatbox'
-}
+},
 ```
 
 Once applied to the initial_tabs array, our custom HTML tab will be available.
