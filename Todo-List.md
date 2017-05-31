@@ -16,7 +16,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [x] utilize localStorage to remember the user's opened tabs
   - [x] add a config option for opening multiple tabs on startup
   - [ ] add drag and drop functionality for tabs
-- [ ] add page numbers to forums to load older / newer pages
+- [x] add page numbers to forums to load older / newer pages
 
 
 #### Messaging
@@ -44,7 +44,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [x] setup new topic form and sending functionality
   - [x] load the created topic once it's submitted
 - [ ] add mark all messages read button
-- [ ] add button in chats to view older posts
+- [x] add button in chats to view older posts
+  - [ ] strip out the first post on these versions : phpbb2, invision
 - [x] temporarily store the last sent message so it can be resent in the event an error occurs.
 
 
@@ -60,10 +61,12 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [x] add theme color to FAM toolbar on Forumactif Edge
 - [x] add icons to topics and forums so it's easier to differentiate the two
   - [ ] change icon colors when a new post is available AND the icon if the forum / topic is locked.
-- [ ] add custom html option to initial tabs for creating custom tabs with html, like a chatbox tab
+- [x] add custom html option to initial tabs for creating custom tabs with html, like a chatbox tab
+- [x] add error message if the forums / topics could not be acquired
 
 
 ## Fix / Change
+- [ ] fix scrolling to the last message when images aren't loaded
 - [x] fix tabs still loading when quickly switching to another. We need to abort the previous request.
 - [x] fix ad forums showing. Our main focus is forums, so these two "forum" types should be hidden.
 - [x] Change how drop downs disappear. Instead of on mouseleave, let's use onclick of another element.
@@ -78,7 +81,6 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [x] fix emoticon drop down scroll bar disappearing (appears to only occur in Opera)
 - [x] fix guests being able to post when there's no reply button
   - [x] also fix the message sending for guests so guests can leave messages ; it'll require extra data during submission.
-- [ ] fix scrolling to the last message when images aren't loaded
 - [x] fix servimg popup being blocked on some forums.
 - [x] fix message submission ~~on Firefox.~~ After sending or receiving a message you will be unable to send anymore messages.
   - The problem wasn't related to Firefox, it was caused by a profile pref. : "Display a notification when new replies are written."
