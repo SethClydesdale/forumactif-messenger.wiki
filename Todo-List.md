@@ -6,9 +6,9 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [x] add drop down nav menu for various options such as...
   - [x] a Home button for going back to first history entry
   - [ ] a Search button for opening up a search page
-  - [ ] a Settings button for configuring personal settings
-    - [ ] add a full screen option
-    - [ ] add the ability to resize the chat window
+  - [x] a Settings button for configuring personal settings
+    - [x] add a full screen option
+    - [x] add the ability to resize the chat window
     - [ ] add theme picker so the user can switch between dark / light
     - [ ] add chat bubble color preference
   - [x] an About button for viewing info about FAM + Checking for updates on Github
@@ -28,7 +28,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [x] add auto-refresh for new messages
     - [x] add timeout for auto-refresh after period of inactivity
   - [ ] add notification when new messages are posted
-  - [ ] add indicator for flood control timeout
+  - [x] add indicator for flood control timeout
   - [x] work on emoticons popup
   - [x] work on attachment popup for images and videos
     - [x] add number on attachment button to indicate the number of attached items
@@ -45,7 +45,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [x] load the created topic once it's submitted
 - [ ] add mark all messages read button
 - [x] add button in chats to view older posts
-  - [ ] strip out the first post on these versions : phpbb2, invision
+  - [x] strip out the first post on these versions : phpbb2, invision
 - [x] temporarily store the last sent message so it can be resent in the event an error occurs.
 
 
@@ -57,7 +57,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 #### Misc
 - [x] add tooltips to various icons so people know what they do.
-- [ ] add new styles for quotes, codeboxes, etc.. in messages (collapsing these elements by default is preferred)
+- [x] add new styles for quotes, codeboxes, etc.. in messages.
 - [x] add theme color to FAM toolbar on Forumactif Edge
 - [x] add icons to topics and forums so it's easier to differentiate the two
   - [ ] change icon colors when a new post is available AND the icon if the forum / topic is locked.
