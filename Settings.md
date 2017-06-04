@@ -5,6 +5,7 @@ Forumactif Messenger provides your members with various personal settings, so th
 - [Full Screen](#full-screen)
 - [Window Width](#window-width)
 - [Window Height](#window-height)
+- [Reset Default Settings](#reset-default-settings)
 
 ### How to Access Settings
 New to Forumactif Messenger and want to personalize it to fit your needs? No problem! To access the Settings page, click the Menu icon, and then the Cog. After this you'll be in the Settings page and can configure Forumactif Messenger!
@@ -37,3 +38,12 @@ The Window Height setting allows you to adjust the overall height of the Forumac
 [![](https://i58.servimg.com/u/f58/18/21/41/30/wh-q2310.gif)](https://i58.servimg.com/u/f58/18/21/41/30/wh-q2310.gif)
 
 Feel free to use this option to customize the height of Forumactif Messenger to what you prefer.
+
+---
+
+### Reset Default Settings
+The Reset Default Settings button allows you to restore the default settings of Forumactif Messenger. Clicking the button will bring up a confirmation, once you confirm, all personal settings you have set for Forumactif Messenger will be deleted and restored to their default states.
+
+[![](https://i58.servimg.com/u/f58/18/21/41/30/re-qrt10.gif)](https://i58.servimg.com/u/f58/18/21/41/30/re-qrt10.gif)
+
+This option is particularly useful if you want to delete your current settings for Forumactif Messenger.
