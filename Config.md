@@ -162,13 +162,17 @@ This option is meant to help reduce the amount of requests sent to the server.
 ---
 
 ### flood_control
-The `flood_control` config option limits the amount of messages you can send every few seconds. By default, you must wait `5000` milliseconds (5 seconds) after sending a message before you can send another. This option is set in place to prevent spam, but also to prevent message loss due to sending too many messages on the forum in a small window of time. If you find this option bothersome you can set it to `0`, however, you may experience loss of messages if you send too many at once.
+The `flood_control` config option limits the amount of messages you can send every few seconds. By default, you must wait `5000` milliseconds (5 seconds) after sending a message before you can send another. This option is set in place to prevent spam, but to also to correspond with the flood control security option on the forum. Sending too many messages at once in a small amount of time can cause an error message to appear that will ask if you want to resend your message, this occurs because the forum could not process your request due to the aforementioned security option.
+
+If you find this option bothersome you can set it to `0`, however, you may experience the issue mentioned above.
 
 ```javascript
 flood_control : 0
 ```
 
-It's recommended that you leave this at 5 or 3 seconds, or set it to what flood control is set to on your forum : **Admin Panel > General > Security > flood control**
+It's recommended that you leave this at 5 or 10 seconds, or set it to what flood control is set to on your forum : **Admin Panel > General > Security > flood control**. During the flood_control "timeout period" a bar to the left of the textarea will tick down. When this bar disappears completely, it means you can send your next message.
+
+[![](https://i58.servimg.com/u/f58/18/21/41/30/24v6y610.gif)](https://i58.servimg.com/u/f58/18/21/41/30/24v6y610.gif)
 
 ---
 
