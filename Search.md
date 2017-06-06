@@ -2,7 +2,7 @@ Forumactif Messenger offers a search page so that you can find and search for sp
 
 [![](https://i58.servimg.com/u/f58/18/21/41/30/eqgt4510.png)](https://i58.servimg.com/u/f58/18/21/41/30/eqgt4510.png)
 
-After this you'll be able to search for topics using the search bar ! (see list and image example below)
+After this you'll be able to search for topics using the search bar ! For more information, see the example below.
 
 1. Type your search keywords into the search bar to bring up results.
 2. Results relevant to your keywords will show up in the box below the search bar as you type.
