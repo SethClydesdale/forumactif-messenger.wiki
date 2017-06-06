@@ -6,6 +6,6 @@
 - [Settings](https://github.com/SethClydesdale/forumactif-messenger/wiki/Settings)
 - [Updating](https://github.com/SethClydesdale/forumactif-messenger/wiki/Updating)
 
-#### :file_folder: Reports and Development
+#### :file_folder: Reports and Notes
 - [Reporting Bugs](https://github.com/SethClydesdale/forumactif-messenger/wiki/Reporting-Bugs)
 - [Todo List](https://github.com/SethClydesdale/forumactif-messenger/wiki/Todo-List)
