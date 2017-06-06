@@ -5,7 +5,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 #### Navigation
 - [x] add drop down nav menu for various options such as...
   - [x] a Home button for going back to first history entry
-  - [ ] a Search button for opening up a search page
+  - [x] a Search button for opening up a search page
   - [x] a Settings button for configuring personal settings
     - [x] add a full screen option
     - [x] add the ability to resize the chat window
@@ -67,6 +67,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 ## Fix / Change
 - [ ] fix scrolling to the last message when images aren't loaded
+- [x] fix Forumactif Messenger automatically going fullscreen when the chat is embedded. (the fullscreen setting should only persist on the popup version)
 - [x] fix tabs still loading when quickly switching to another. We need to abort the previous request.
 - [x] fix ad forums showing. Our main focus is forums, so these two "forum" types should be hidden.
 - [x] Change how drop downs disappear. Instead of on mouseleave, let's use onclick of another element.
