@@ -2,6 +2,7 @@ Forumactif Messenger allows you to configure it the way you want. There's a hand
 
 **Quick Navigation**
 - [chat_page](#chat_page)
+- [chat_permission](#chat_permission)
 - [main_title](#main_title)
 - [embed](#embed)
 - [tabs](#tabs)
@@ -30,6 +31,34 @@ chat_page : 'http://fmdesign.forumotion.com/f1-general-discussion'
 ```
 
 **Note :** The URL must link to either a category, forum, or topic. Anything else may cause an error.
+
+---
+
+### chat_permission
+The `chat_permission` config option determines who can see and use Forumactif Messenger. This option is set to `'all'` by default, which means guests, members, and staff can all use the chat. Change the value of this option if you want to show Forumactif Messenger to only a certain group of users.
+
+Below is a list of all possible permission values.
+- [all](#chat_permission--all)
+- [member](#chat_permission--member)
+- [staff](#chat_permission--staff)
+
+#### chat_permission : all
+Setting the permission value to `'all'` makes the chat visible to guests, members, and staff.
+```javascript
+chat_permission : 'all'
+```
+
+#### chat_permission : member
+Setting the permission value to `'member'` makes the chat visible to members and staff. Guests will not be able to see or use the chat.
+```javascript
+chat_permission : 'member'
+```
+
+#### chat_permission : staff
+Setting the permission value to `'staff'` makes the chat visible to staff members exclusively. That means only moderators and admins will be able to see and use the chat.
+```javascript
+chat_permission : 'staff'
+```
 
 ---
 
