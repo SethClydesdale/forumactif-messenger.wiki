@@ -56,6 +56,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Misc
+- [ ] find a CDN to deliver Forumactif Messenger CSS.
 - [x] add tooltips to various icons so people know what they do.
 - [x] add new styles for quotes, codeboxes, etc.. in messages.
 - [x] add theme color to FAM toolbar on Forumactif Edge
