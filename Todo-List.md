@@ -10,7 +10,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
     - [x] add a full screen option
     - [x] add the ability to resize the chat window
     - [ ] add theme picker so the user can switch between dark / light
-    - [ ] add chat bubble color preference
+    - [ ] ~~add chat bubble color preference~~ This may interfere with readability. Instead we should offer an assortment of "Theme colors" that are only visible on the user-end, similar to Forumactif Edge.
   - [x] an About button for viewing info about FAM + Checking for updates on Github
 - [x] add tab functionality, so the user can have multiple instances of FAM open.
   - [x] utilize localStorage to remember the user's opened tabs
@@ -51,8 +51,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 #### Customization
 - [ ] add functionality for the ignore config options, so the admin can choose to ignore first posts and announcements / stickies.
-- [ ] add config option for hiding chat to guests
-  - [ ] additionally adding an option for showing the chat only to staff might be a good idea as well
+- [x] add config option for hiding chat to guests
+  - [x] additionally adding an option for showing the chat only to staff might be a good idea as well
 
 
 #### Misc
