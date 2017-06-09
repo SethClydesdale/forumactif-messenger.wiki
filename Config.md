@@ -11,6 +11,8 @@ Forumactif Messenger allows you to configure it the way you want. There's a hand
 - [timeout](#timeout)
 - [flood_control](#flood_control)
 - [max_attachments](#max_attachments)
+- [ignore_announcements](#ignore_announcements)
+- [ignore_firstpost](#ignore_firstpost)
 - [no_avatar](#no_avatar)
 - [no_name](#no_name)
 - [lang](#lang)
@@ -215,6 +217,24 @@ max_attachments : 1
 Whenever the user tries to add more than `1` attachment they will be met with an error message.
 
 [![](https://i58.servimg.com/u/f58/18/21/41/30/captur47.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur47.png)
+
+---
+
+### ignore_announcements
+The `ignore_announcements` config option allows you to hide or show announcement and sticky topics. Announcements and stickies are shown by default, so if you don't want to see them you can hide them by setting this option to `true`.
+
+```javascript
+ignore_announcements : true
+```
+
+---
+
+### ignore_firstpost
+The `ignore_firstpost` config option allows you to hide or show the first post reminder in topics. The first post is hidden by default (except on the first page). Set this option to `false` if you want to show the first post reminder.
+
+```javascript
+ignore_firstpost : false
+```
 
 ---
 
