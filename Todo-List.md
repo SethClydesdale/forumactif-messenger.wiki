@@ -43,14 +43,14 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [x] add new topic button
   - [x] setup new topic form and sending functionality
   - [x] load the created topic once it's submitted
-- [ ] add mark all messages read button
+- [ ] add mark all messages read button. We should also add in the view posts since last visit and other search links.. delete cookies as well.
 - [x] add button in chats to view older posts
   - [x] strip out the first post on these versions : phpbb2, invision
 - [x] temporarily store the last sent message so it can be resent in the event an error occurs.
 
 
 #### Customization
-- [ ] add functionality for the ignore config options, so the admin can choose to ignore first posts and announcements / stickies.
+- [x] add functionality for the ignore config options, so the admin can choose to ignore first posts and announcements / stickies.
 - [x] add config option for hiding chat to guests
   - [x] additionally adding an option for showing the chat only to staff might be a good idea as well
 
