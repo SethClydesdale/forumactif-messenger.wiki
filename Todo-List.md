@@ -20,14 +20,15 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Messaging
+- [ ] add notification when new messages are posted
 - [x] make clicking a username in the topics add a mention handle to the textarea. (@"username")
 - [x] add message submission in topics
-  - [ ] add message editing
-  - [ ] add message deletion
-  - [ ] add ability to moderate messages (check permissions by query selecting the topic modtools)
+  - [x] add message quoting
+  - [x] add message editing
+  - [x] add message deletion
+  - [x] add ability to moderate messages (check permissions by query selecting the topic modtools)
   - [x] add auto-refresh for new messages
     - [x] add timeout for auto-refresh after period of inactivity
-  - [ ] add notification when new messages are posted
   - [x] add indicator for flood control timeout
   - [x] work on emoticons popup
   - [x] work on attachment popup for images and videos
@@ -36,14 +37,12 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
       - [x] integrate servimg into this option for uploading
     - [x] add "attach a gif" (we can utilize the Giphy API)
     - [x] add "attach a video"
-      - [ ] We should consider upgrading the video search to use the [youtube search API](https://developers.google.com/youtube/v3/docs/search/list) later on
     - [x] add attachment manager so the user can remove attachments
   - [x] add height limit to images in messages
     - [x] we still want people to be able to view the full size, so we need to create a viewer that shows the full image on click.
 - [x] add new topic button
   - [x] setup new topic form and sending functionality
   - [x] load the created topic once it's submitted
-- [ ] add mark all messages read button. We should also add in the view posts since last visit and other search links.. delete cookies as well.
 - [x] add button in chats to view older posts
   - [x] strip out the first post on these versions : phpbb2, invision
 - [x] temporarily store the last sent message so it can be resent in the event an error occurs.
@@ -56,6 +55,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Misc
+- [ ] add mark all messages read button. We should also add in the view posts since last visit and other search links.. delete cookies as well.
 - [ ] find a CDN to deliver Forumactif Messenger CSS.
 - [x] add tooltips to various icons so people know what they do.
 - [x] add new styles for quotes, codeboxes, etc.. in messages.
@@ -96,4 +96,5 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [ ] create a github page for configuring Forumactif Messenger.
   - [ ] include a translation option in this page that loads a user-generated lang object from the Github repo.
 - [ ] add pm support
+- [ ] We should consider upgrading the video search to use the [youtube search API](https://developers.google.com/youtube/v3/docs/search/list) later on
 - [ ] turn into app w/[electron](https://electron.atom.io/)
