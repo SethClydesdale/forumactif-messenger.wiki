@@ -61,7 +61,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [x] add new styles for quotes, codeboxes, etc.. in messages.
 - [x] add theme color to FAM toolbar on Forumactif Edge
 - [x] add icons to topics and forums so it's easier to differentiate the two
-  - [ ] change icon colors when a new post is available AND the icon if the forum / topic is locked.
+  - [x] change icon colors when a new post is available AND the icon if the forum / topic is locked.
 - [x] add custom html option to initial tabs for creating custom tabs with html, like a chatbox tab
 - [x] add error message if the forums / topics could not be acquired
 
