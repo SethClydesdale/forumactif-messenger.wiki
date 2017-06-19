@@ -5,6 +5,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 #### Navigation
 - [x] add drop down nav menu for various options such as...
   - [x] a Home button for going back to first history entry
+  - [x] a Log in button for logging in
+  - [x] a Profile button for viewing the user profile and logging out
   - [x] a Search button for opening up a search page
   - [x] a Settings button for configuring personal settings
     - [x] add a full screen option
