@@ -57,8 +57,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Misc
-- [ ] add mark all messages read button. We should also add in the view posts since last visit and other search links.. delete cookies as well.
 - [ ] find a CDN to deliver Forumactif Messenger CSS.
+- [x] add mark all messages read button. We should also add in the view posts since last visit and other search links.. delete cookies as well.
 - [x] add tooltips to various icons so people know what they do.
 - [x] add new styles for quotes, codeboxes, etc.. in messages.
 - [x] add theme color to FAM toolbar on Forumactif Edge
