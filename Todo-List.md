@@ -11,8 +11,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [x] a Settings button for configuring personal settings
     - [x] add a full screen option
     - [x] add the ability to resize the chat window
-    - [ ] add theme picker so the user can switch between dark / light
-    - [ ] ~~add chat bubble color preference~~ This may interfere with readability. Instead we should offer an assortment of "Theme colors" that are only visible on the user-end, similar to Forumactif Edge.
+    - [x] add theme picker so the user can switch between dark / light
+    - [x] ~~add chat bubble color preference~~ This may interfere with readability. Instead we should offer an assortment of "Theme colors" that are only visible on the user-end, similar to Forumactif Edge.
   - [x] an About button for viewing info about FAM + Checking for updates on Github
 - [x] add tab functionality, so the user can have multiple instances of FAM open.
   - [x] utilize localStorage to remember the user's opened tabs
