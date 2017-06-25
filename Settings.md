@@ -5,6 +5,8 @@ Forumactif Messenger provides your members with various personal settings, so th
 - [Full Screen](#full-screen)
 - [Window Width](#window-width)
 - [Window Height](#window-height)
+- [Theme](#theme)
+- [Theme Color](#theme-color)
 - [Reset Default Settings](#reset-default-settings)
 
 ### How to Access Settings
@@ -38,6 +40,20 @@ The Window Height setting allows you to adjust the overall height of the Forumac
 [![](https://i58.servimg.com/u/f58/18/21/41/30/wh-q2310.gif)](https://i58.servimg.com/u/f58/18/21/41/30/wh-q2310.gif)
 
 Feel free to use this option to customize the height of Forumactif Messenger to what you prefer.
+
+---
+
+### Theme
+The Theme option lets you change the theme to whatever you want, so that you can chat in your favorite style, such as a dark theme. Theme's are submitted by the community, so if you don't see a theme that appeals to you, then you can create one and [submit it to the community](https://github.com/SethClydesdale/forumactif-messenger/blob/master/CONTRIBUTING.md#contributing-a-theme)!
+
+[![](https://i11.servimg.com/u/f11/18/21/41/30/theme10.gif)](https://i11.servimg.com/u/f11/18/21/41/30/theme10.gif)
+
+---
+
+### Theme Color
+The Theme Color option lets you change the primary color of Forumactif Messenger, so you can chat in your favorite color. If at anytime you want to revert to the default primary color, just click the "X" button and it'll reset the theme color.
+
+[![](https://i11.servimg.com/u/f11/18/21/41/30/color10.gif)](https://i11.servimg.com/u/f11/18/21/41/30/color10.gif)
 
 ---
 
