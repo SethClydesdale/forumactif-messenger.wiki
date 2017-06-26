@@ -13,6 +13,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
     - [x] add the ability to resize the chat window
     - [x] add theme picker so the user can switch between dark / light
     - [x] ~~add chat bubble color preference~~ This may interfere with readability. Instead we should offer an assortment of "Theme colors" that are only visible on the user-end, similar to Forumactif Edge.
+    - [ ] add an Admin Only button for configuring the internal options for FAM. We'll most likely want to make a new page for this.
+      - [ ] include a translation option in this page that loads a user-generated lang object from the Github repo.
   - [x] an About button for viewing info about FAM + Checking for updates on Github
 - [x] add tab functionality, so the user can have multiple instances of FAM open.
   - [x] utilize localStorage to remember the user's opened tabs
@@ -22,7 +24,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Messaging
-- [ ] add notification when new messages are posted
+- [ ] add notification when new messages are posted. We should remove the auto-scroll and instead show an indicator at the top of the chat window, clicking the indicator jumps the user to the newest post.
+- [x] add an online indicator to show which users are currently online in the chat. Perhaps a little circle near the avatar that shows red and green based on the online state.
 - [x] make clicking a username in the topics add a mention handle to the textarea. (@"username")
 - [x] add message submission in topics
   - [x] add message quoting
@@ -57,7 +60,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Misc
-- [ ] find a CDN to deliver Forumactif Messenger CSS.
+- [ ] consider finding a decent CDN to deliver Forumactif Messenger CSS. Free is preferred, since this project isn't funded.
+- [x] hide the sync and update button for non-admins
 - [x] add mark all messages read button. We should also add in the view posts since last visit and other search links.. delete cookies as well.
 - [x] add tooltips to various icons so people know what they do.
 - [x] add new styles for quotes, codeboxes, etc.. in messages.
@@ -95,8 +99,6 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 ## Ideas for later development stages
-- [ ] create a github page for configuring Forumactif Messenger.
-  - [ ] include a translation option in this page that loads a user-generated lang object from the Github repo.
 - [ ] add pm support
-- [ ] We should consider upgrading the video search to use the [youtube search API](https://developers.google.com/youtube/v3/docs/search/list) later on
+- [ ] We should consider upgrading the video search to use the [youtube search API](https://developers.google.com/youtube/v3/docs/search/list)
 - [ ] turn into app w/[electron](https://electron.atom.io/)
