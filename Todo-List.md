@@ -24,7 +24,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Messaging
-- [ ] add notification when new messages are posted. We should remove the auto-scroll and instead show an indicator at the top of the chat window, clicking the indicator jumps the user to the newest post.
+- [x] add notification when new messages are posted. We should remove the auto-scroll and instead show an indicator at the top of the chat window, clicking the indicator jumps the user to the newest post.
+  - [ ] additionally we should consider adding an audio notification for all new messages, regardless of visibility.
 - [x] add an online indicator to show which users are currently online in the chat. Perhaps a little circle near the avatar that shows red and green based on the online state.
 - [x] make clicking a username in the topics add a mention handle to the textarea. (@"username")
 - [x] add message submission in topics
@@ -73,7 +74,6 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 ## Fix / Change
-- [ ] fix scrolling to the last message when images aren't loaded
 - [x] fix Forumactif Messenger automatically going fullscreen when the chat is embedded. (the fullscreen setting should only persist on the popup version)
 - [x] fix tabs still loading when quickly switching to another. We need to abort the previous request.
 - [x] fix ad forums showing. Our main focus is forums, so these two "forum" types should be hidden.
