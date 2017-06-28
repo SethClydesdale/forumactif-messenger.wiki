@@ -61,6 +61,8 @@ The Theme Color option lets you change the primary color of Forumactif Messenger
 ### Sound Notification
 The Sound Notification setting lets you choose if you want to hear a sound play when a new message has been posted in the chat. If you want to "hear" when a new message is posted make sure that this option is checked, otherwise leave it unchecked for peace and quiet. It's a good option for knowing when a new message is posted, especially if you're viewing another tab in your browser.
 
+[![](https://i11.servimg.com/u/f11/18/21/41/30/captur14.png)](https://i11.servimg.com/u/f11/18/21/41/30/captur14.png)
+
 **Note :** The default state of this setting is determined by the administrator, however, it is disabled by default on a clean install of Forumactif Messenger.
 
 ---
