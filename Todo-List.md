@@ -20,12 +20,13 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [x] utilize localStorage to remember the user's opened tabs
   - [x] add a config option for opening multiple tabs on startup
   - [ ] add drag and drop functionality for tabs
+  - [ ] see if you can add middle-mouse-click for quick closing tabs
 - [x] add page numbers to forums to load older / newer pages
 
 
 #### Messaging
 - [x] add notification when new messages are posted. We should remove the auto-scroll and instead show an indicator at the top of the chat window, clicking the indicator jumps the user to the newest post.
-  - [ ] additionally we should consider adding an audio notification for all new messages, regardless of visibility.
+  - [x] additionally we should consider adding an audio notification for all new messages, regardless of visibility.
 - [x] add an online indicator to show which users are currently online in the chat. Perhaps a little circle near the avatar that shows red and green based on the online state.
 - [x] make clicking a username in the topics add a mention handle to the textarea. (@"username")
 - [x] add message submission in topics
@@ -62,6 +63,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 #### Misc
 - [ ] consider finding a decent CDN to deliver Forumactif Messenger CSS. Free is preferred, since this project isn't funded.
+- [x] tidy up the emoticons frame by removing the OK button and label.
 - [x] hide the sync and update button for non-admins
 - [x] add mark all messages read button. We should also add in the view posts since last visit and other search links.. delete cookies as well.
 - [x] add tooltips to various icons so people know what they do.
@@ -74,6 +76,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 ## Fix / Change
+- [x] fix pagination border remaining when there are no pages.
+- [x] fix actions element jumping out of FAM container when loading a topic.
 - [x] fix Forumactif Messenger automatically going fullscreen when the chat is embedded. (the fullscreen setting should only persist on the popup version)
 - [x] fix tabs still loading when quickly switching to another. We need to abort the previous request.
 - [x] fix ad forums showing. Our main focus is forums, so these two "forum" types should be hidden.
