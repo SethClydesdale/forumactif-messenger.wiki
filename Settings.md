@@ -7,6 +7,7 @@ Forumactif Messenger provides your members with various personal settings, so th
 - [Window Height](#window-height)
 - [Theme](#theme)
 - [Theme Color](#theme-color)
+- [Sound Notification](#sound-notification)
 - [Reset Default Settings](#reset-default-settings)
 
 ### How to Access Settings
@@ -54,6 +55,13 @@ The Theme option lets you change the theme to whatever you want, so that you can
 The Theme Color option lets you change the primary color of Forumactif Messenger, so you can chat in your favorite color. If at anytime you want to revert to the default primary color, just click the "X" button and it'll reset the theme color.
 
 [![](https://i11.servimg.com/u/f11/18/21/41/30/color10.gif)](https://i11.servimg.com/u/f11/18/21/41/30/color10.gif)
+
+---
+
+### Sound Notification
+The Sound Notification setting lets you choose if you want to hear a sound play when a new message has been posted in the chat. If you want to "hear" when a new message is posted make sure that this option is checked, otherwise leave it unchecked for peace and quiet. It's a good option for knowing when a new message is posted, especially if you're viewing another tab in your browser.
+
+**Note :** The default state of this setting is determined by the administrator, however, it is disabled by default on a clean install of Forumactif Messenger.
 
 ---
 
