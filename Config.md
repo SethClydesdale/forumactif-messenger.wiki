@@ -25,6 +25,8 @@ There's a handful of configuration options and this page will go over each one. 
 - [no_avatar](#no_avatar)
 - [no_name](#no_name)
 - [lang](#lang)
+   - [Importing](#importing)
+   - [Exporting](#exporting)
 
 ### chat_page
 The `chat_page` config option determines the initial page that's loaded into Forumactif Messenger. By default this option is an empty string `''` which loads the forums and categories on the main index. You can change this option to load a category, forum, or topic. See the examples below.
@@ -320,3 +322,21 @@ no_name : 'Anon'
 The `lang` config option is an object that contains various texts that display in Forumactif Messenger. This object allows you to change and translate the textual content of Forumactif Messenger to fit what you want, so feel free to edit any of the texts.
 
 [![](https://i58.servimg.com/u/f58/18/21/41/30/captur53.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur53.png)
+
+#### Importing
+> **Note :** Importing is only available via [Admin Configuration](https://github.com/SethClydesdale/forumactif-messenger/wiki/Settings#admin-configuration).
+
+Thanks to recent updates it's now possible to import language packs created by the community. To import a language pack go to **Settings > Admin Config > Language > Import Language**, then select your language, click the arrow button, and finally confirm the action to import the language pack.
+
+[![](https://i11.servimg.com/u/f11/18/21/41/30/import10.png)](https://i11.servimg.com/u/f11/18/21/41/30/import10.png)
+
+Remember to scroll to the bottom of the config page and click **Update Configuration** to save your changes !
+
+#### Exporting
+> **Note :** Exporting is only available via [Admin Configuration](https://github.com/SethClydesdale/forumactif-messenger/wiki/Settings#admin-configuration).
+
+Thanks to recent updates it's now possible to export your language data for Forumactif Messenger. This option was introduced to help make saving, sharing, and contributing translations easier for the community. To export your language data go to **Settings > Admin Config > Language**, scroll to the very bottom of your language data and click the **Export Language Data** button. 
+
+When its done exporting, a textarea will show up with your language data in JSON format. You can then save, share, or contribute this data to help make Forumactif Messenger available in more languages.
+
+[![](https://i11.servimg.com/u/f11/18/21/41/30/export10.png)](https://i11.servimg.com/u/f11/18/21/41/30/export10.png)
