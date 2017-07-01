@@ -1,10 +1,16 @@
-Forumactif Messenger allows you to configure it the way you want. There's a handful of configuration options and this page will go over each one. Use the list below to quickly jump to an option.
+Forumactif Messenger allows you to configure it the way you want. There's two ways to configure Forumactif Messenger : 
+
+1. **Directly** by editing the script in Admin Panel > Modules > JS Codes management
+2. Use the **Admin Configuration** page in FAM. This can be accessed via Settings > Admin Config
+
+There's a handful of configuration options and this page will go over each one. Use the list below to quickly jump to an option.
 
 **Quick Navigation**
 - [chat_page](#chat_page)
 - [chat_permission](#chat_permission)
 - [main_title](#main_title)
 - [embed](#embed)
+- [update_channel](#update_channel)
 - [tabs](#tabs)
 - [initial_tabs](#initial_tabs)
 - [refresh](#refresh)
@@ -13,6 +19,9 @@ Forumactif Messenger allows you to configure it the way you want. There's a hand
 - [max_attachments](#max_attachments)
 - [ignore_announcements](#ignore_announcements)
 - [ignore_firstpost](#ignore_firstpost)
+- [hide_menu_avatar](#hide_menu_avatar)
+- [sound_notif_auto_enabled](#sound_notif_auto_enabled)
+- [sound_notif_file](#sound_notif_file)
 - [no_avatar](#no_avatar)
 - [no_name](#no_name)
 - [lang](#lang)
@@ -86,6 +95,19 @@ You'll want to change the placement of the script to **in the homepage** if you'
 [![](https://i58.servimg.com/u/f58/18/21/41/30/captur45.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur45.png)
 
 You can of course place the HTML tag given in this example anywhere you want ; it's not limited to the homepage message.
+
+---
+
+### update_channel
+The `update_channel` config option lets you choose where you receive updates for Forumactif Messenger from. By default this option is set to `'production'` which delivers a stable production ready build of Forumactif Messenger. If you want to beta test new features before they're ready, you can change this option's value to `'developer'` which will connect you to the Developer Channel.
+
+```javascript
+update_channel : 'developer'
+```
+
+Please note that the developer version of Forumactif Messenger may be unstable and subject to bugs. If you find any bugs please make sure to [report them](https://github.com/SethClydesdale/forumactif-messenger/blob/master/CONTRIBUTING.md#bug-reports) and specify what update_channel you're connected to. Also you MUST perform an "update" or "sync" via the about page to get the latest production or developer build of Forumactif Messenger.
+
+[![](https://i11.servimg.com/u/f11/18/21/41/30/captur15.png)](https://i11.servimg.com/u/f11/18/21/41/30/captur15.png)
 
 ---
 
@@ -235,6 +257,44 @@ The `ignore_firstpost` config option allows you to hide or show the first post r
 ```javascript
 ignore_firstpost : false
 ```
+
+---
+
+### hide_menu_avatar
+The `hide_menu_avatar` config option lets you hide or show your avatar in the main menu. By default the user avatar will show in the menu, clicking the avatar takes the user to their profile. If you want to show the standard icon instead of the user avatar, change this option's value to `true`.
+
+```javascript
+hide_menu_avatar : true
+```
+
+The result would be as follows.
+
+[![](https://i11.servimg.com/u/f11/18/21/41/30/hide_m10.png)](https://i11.servimg.com/u/f11/18/21/41/30/hide_m10.png)
+
+---
+
+### sound_notif_auto_enabled
+The `sound_notif_auto_enabled` option lets the admin choose if the sound notification is enabled for all users on start up. By default this option is set to `false` which allows the user to decide if they want to receive sound notifications for messages via the [settings page](https://github.com/SethClydesdale/forumactif-messenger/wiki/Settings). If you want the sound notifications to be enabled by default, set this option to `true`.
+
+```javascript
+sound_notif_auto_enabled : true
+```
+
+---
+
+### sound_notif_file
+The `sound_notif_file` option lets the admin choose what sound is played when users receive a sound notification. The sound notification is set to `zelda.mono.mp3` by default. You can change this file to any mp3 that you want to play when a new message is posted, such as `future.mp3` for example.
+
+```javascript
+sound_notif_file : 'http://illiweb.com/fa/fdf/future.mp3'
+```
+
+Here are a few other sound files that you can use, courtesy of [Forumactif](https://www.forumactif.com/).
+
+- [Future](http://illiweb.com/fa/fdf/future.mp3) : `http://illiweb.com/fa/fdf/future.mp3`
+- [Hal](http://illiweb.com/fa/fdf/hal.mp3) : `http://illiweb.com/fa/fdf/hal.mp3`
+- [Secret](http://illiweb.com/fa/fdf/secret.mp3) : `http://illiweb.com/fa/fdf/secret.mp3`
+- [Zelda](http://illiweb.com/fa/fdf/zelda.mono.mp3) : `http://illiweb.com/fa/fdf/zelda.mono.mp3`
 
 ---
 
