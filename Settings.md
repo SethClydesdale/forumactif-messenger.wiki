@@ -9,6 +9,7 @@ Forumactif Messenger provides your members with various personal settings, so th
 - [Theme Color](#theme-color)
 - [Sound Notification](#sound-notification)
 - [Reset Default Settings](#reset-default-settings)
+- [Admin Configuration](#admin-configuration)
 
 ### How to Access Settings
 New to Forumactif Messenger and want to personalize it to fit your needs? No problem! To access the Settings page, click the Menu icon, and then the Cog. After this you'll be in the Settings page and can configure Forumactif Messenger!
@@ -73,3 +74,12 @@ The Reset Default Settings button allows you to restore the default settings of 
 [![](https://i58.servimg.com/u/f58/18/21/41/30/re-qrt10.gif)](https://i58.servimg.com/u/f58/18/21/41/30/re-qrt10.gif)
 
 This option is particularly useful if you want to delete your current settings for Forumactif Messenger.
+
+---
+
+### Admin Configuration
+The Admin Configuration button is only visible to the administrator of the forum and for good reason : it lets you -- the admin -- access and modify the internal configuration of Forumactif Messenger.
+
+[![](https://i11.servimg.com/u/f11/18/21/41/30/captur16.png)](https://i11.servimg.com/u/f11/18/21/41/30/captur16.png)
+
+The configuration options available on this page are exactly the same as the ones in the Forumactif Messenger script. So if you have any questions about the options available on this page, please check out the [Configuration page](https://github.com/SethClydesdale/forumactif-messenger/wiki/Config).
