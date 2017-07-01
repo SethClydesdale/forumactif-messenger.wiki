@@ -337,6 +337,6 @@ Remember to scroll to the bottom of the config page and click **Update Configura
 
 Thanks to recent updates it's now possible to export your language data for Forumactif Messenger. This option was introduced to help make saving, sharing, and contributing translations easier for the community. To export your language data go to **Settings > Admin Config > Language**, scroll to the very bottom of your language data and click the **Export Language Data** button. 
 
-When its done exporting, a textarea will show up with your language data in JSON format. You can then save, share, or contribute this data to help make Forumactif Messenger available in more languages.
+When its done exporting, a textarea will show up with your language data in JSON format. You can then save, share, or contribute this data to help make Forumactif Messenger available in more languages. See ["Contributing a Translation"](https://github.com/SethClydesdale/forumactif-messenger/blob/master/CONTRIBUTING.md#contributing-a-translation) if you're interested in contributing a translation to Forumactif Messenger.
 
 [![](https://i11.servimg.com/u/f11/18/21/41/30/export10.png)](https://i11.servimg.com/u/f11/18/21/41/30/export10.png)
