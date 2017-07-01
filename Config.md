@@ -1,7 +1,7 @@
 Forumactif Messenger allows you to configure it the way you want. There's two ways to configure Forumactif Messenger : 
 
 1. **Directly** by editing the script in Admin Panel > Modules > JS Codes management
-2. Use the **Admin Configuration** page in FAM. This can be accessed via Settings > Admin Config
+2. Use the [**Admin Configuration**](https://github.com/SethClydesdale/forumactif-messenger/wiki/Settings#admin-configuration) page in FAM. This can be accessed via Settings > Admin Config
 
 There's a handful of configuration options and this page will go over each one. Use the list below to quickly jump to an option.
 
