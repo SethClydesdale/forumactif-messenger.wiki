@@ -13,14 +13,13 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
     - [x] add the ability to resize the chat window
     - [x] add theme picker so the user can switch between dark / light
     - [x] ~~add chat bubble color preference~~ This may interfere with readability. Instead we should offer an assortment of "Theme colors" that are only visible on the user-end, similar to Forumactif Edge.
-    - [ ] add an Admin Only button for configuring the internal options for FAM. We'll most likely want to make a new page for this.
-      - [ ] include a translation option in this page that loads a user-generated lang object from the Github repo.
+    - [x] add an Admin Only button for configuring the internal options for FAM. We'll most likely want to make a new page for this.
+      - [x] include a translation option in this page that loads a user-generated lang object from the Github repo.
   - [x] an About button for viewing info about FAM + Checking for updates on Github
 - [x] add tab functionality, so the user can have multiple instances of FAM open.
   - [x] utilize localStorage to remember the user's opened tabs
   - [x] add a config option for opening multiple tabs on startup
   - [ ] add drag and drop functionality for tabs
-  - [ ] see if you can add middle-mouse-click for quick closing tabs
 - [x] add page numbers to forums to load older / newer pages
 
 
@@ -76,6 +75,11 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 ## Fix / Change
+- [x] fix tab still loading after closing the tab.
+- [x] fix embed option so that it only embeds Forumactif Messenger if the specified selector is available.
+- [x] fix new tab overlay overlapping the menu and tabs bar.
+- [x] fix paste via context menu not enabling send button in chats.
+- [x] make chat permission values translatable. We should probably shift the permissions over to an array, and make the config values indexes instead.
 - [x] fix pagination border remaining when there are no pages.
 - [x] fix actions element jumping out of FAM container when loading a topic.
 - [x] fix Forumactif Messenger automatically going fullscreen when the chat is embedded. (the fullscreen setting should only persist on the popup version)
