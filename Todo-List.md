@@ -61,6 +61,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Misc
+- [ ] add shortcuts for navigation and messaging. (e.g. bold = ctrl+b, switch tab = ctrl+shift+pg dn/up, etc..)
 - [ ] consider finding a decent CDN to deliver Forumactif Messenger CSS. Free is preferred, since this project isn't funded.
 - [x] tidy up the emoticons frame by removing the OK button and label.
 - [x] hide the sync and update button for non-admins
