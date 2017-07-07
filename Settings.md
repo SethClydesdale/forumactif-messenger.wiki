@@ -14,7 +14,7 @@ Forumactif Messenger provides your members with various personal settings, so th
 ### How to Access Settings
 New to Forumactif Messenger and want to personalize it to fit your needs? No problem! To access the Settings page, click the Menu icon, and then the Cog. After this you'll be in the Settings page and can configure Forumactif Messenger!
 
-[![](https://i58.servimg.com/u/f58/18/21/41/30/captur56.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur56.png)
+[![](https://i11.servimg.com/u/f11/18/21/41/30/captur20.png)](https://i11.servimg.com/u/f11/18/21/41/30/captur20.png)
 
 Read on below for more information on each individual setting that's available. 
 
