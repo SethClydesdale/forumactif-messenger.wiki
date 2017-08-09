@@ -9,6 +9,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
   - [x] a Profile button for viewing the user profile and logging out
   - [x] a Search button for opening up a search page
   - [x] a Settings button for configuring personal settings
+    - [ ] add disable/enable tabs option
     - [x] add a full screen option
     - [x] add the ability to resize the chat window
     - [x] add theme picker so the user can switch between dark / light
@@ -19,6 +20,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 - [x] add tab functionality, so the user can have multiple instances of FAM open.
   - [x] utilize localStorage to remember the user's opened tabs
   - [x] add a config option for opening multiple tabs on startup
+  - [ ] add refresh button to tabs, so the user can refresh the focueed tab
   - [ ] add drag and drop functionality for tabs
 - [x] add page numbers to forums to load older / newer pages
 
@@ -55,6 +57,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Customization
+- [ ] add "EXCLUDE" option to chat_page, so the user can disable it
 - [x] add functionality for the ignore config options, so the admin can choose to ignore first posts and announcements / stickies.
 - [x] add config option for hiding chat to guests
   - [x] additionally adding an option for showing the chat only to staff might be a good idea as well
