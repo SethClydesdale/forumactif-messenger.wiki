@@ -79,6 +79,7 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 ## Fix / Change
+- [ ] check links in initial_tabs and add view=newest to topic links that don't include it.
 - [x] fix tab still loading after closing the tab.
 - [x] fix embed option so that it only embeds Forumactif Messenger if the specified selector is available.
 - [x] fix new tab overlay overlapping the menu and tabs bar.
