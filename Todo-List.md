@@ -57,7 +57,8 @@ Below is a list of features, fixes, and ideas that need reviewing, implementing,
 
 
 #### Customization
-- [ ] add "EXCLUDE" option to chat_page, so the user can disable it
+- [ ] add option to change position of toggle button and chat window.
+- [ ] add "EXCLUDE" option to chat_page, so the user can disable it.
 - [x] add functionality for the ignore config options, so the admin can choose to ignore first posts and announcements / stickies.
 - [x] add config option for hiding chat to guests
   - [x] additionally adding an option for showing the chat only to staff might be a good idea as well
